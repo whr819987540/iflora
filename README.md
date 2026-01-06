@@ -3,7 +3,7 @@
 ## Installation
 
 - Hardware
-  - a GPU server equipped with $256$GB RAM and six NVIDIA GeForce RTX $4090$ GPUs, each with $24$GB of VRAM
+  - a GPU server equipped with 256GB RAM and six NVIDIA GeForce RTX 4090 GPUs, each with 24GB of VRAM
     - OS: Ubuntu 20.04
     - Cuda: 12.8
     - Python: 3.10.16
